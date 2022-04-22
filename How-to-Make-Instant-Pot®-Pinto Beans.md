@@ -1,5 +1,3 @@
-# Instant Pot® Pinto Beans
-
 **Prep Time** 10 minutes | **Cook Time** 40 minutes | **Total Time** 1 hour
 
 *This recipe assumes the use of the Instant Pot Duo.*
